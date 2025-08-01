@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import axios from "axios";
 import { toast, Toaster } from "react-hot-toast";
 
-export default function LoginPage() {
+export default function ResetPassword() {
   const router = useRouter();
   const [token, setToken] = useState("");
   const [password, setPassword] = useState("");
